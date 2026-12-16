@@ -62,7 +62,7 @@ AnnotationAssertion(rdfs:label <https://orcid.org/0009-0006-7251-3026> "Gopikris
 
 AnnotationAssertion(rdfs:label <https://orcid.org/0009-0008-8150-9779> "Jisoo Seo")
 
-# Individual: <https://orcid.org/0000-0003-1909-9269> (Clint Dowland)
+# Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
 
 AnnotationAssertion(rdfs:label <https://orcid.org/0000-0003-1909-9269> "S. Clint Dowland"@en)
 
