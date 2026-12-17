@@ -17,6 +17,7 @@ Declaration(NamedIndividual(<https://orcid.org/0009-0002-7282-0836>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0003-5583-4731>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0006-7251-3026>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0008-8150-9779>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-1909-9269>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/contributor>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/created>))
 
@@ -60,6 +61,10 @@ AnnotationAssertion(rdfs:label <https://orcid.org/0009-0006-7251-3026> "Gopikris
 # Individual: <https://orcid.org/0009-0008-8150-9779> (Jisoo Seo)
 
 AnnotationAssertion(rdfs:label <https://orcid.org/0009-0008-8150-9779> "Jisoo Seo")
+
+# Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
+
+AnnotationAssertion(rdfs:label <https://orcid.org/0000-0003-1909-9269> "S. Clint Dowland"@en)
 
 
 )

@@ -72,6 +72,12 @@ Datatype: idrange:7
     EquivalentTo: 
         xsd:integer[>= 20000 , <= 1999999]
 
+Datatype: idrange:8
+    Annotations: 
+        allocatedto: "S. Clint Dowland"
+    EquivalentTo: 
+        xsd:integer[>= 8000 , < 9000]
+
 Datatype: xsd:integer
 Datatype: rdf:PlainLiteral
 
